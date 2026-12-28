@@ -18,7 +18,7 @@ Two to four players, everyone for themselves or 2v2. Bots can fill free seats. E
 2. The others pick **Join a game** and type the code.
 3. The host presses **Start match**.
 
-You can also play alone against bots, or try things out in **Practice** against a dummy that stands still.
+You can also play alone against bots, or try things out in **Practice** against a dummy that stands still, without cooldowns if you like.
 
 ## Champions
 
@@ -44,7 +44,8 @@ Everyone has Fireball, Blink, Arcane Push and Ward, and picks one more before th
 - **Swap:** trade places with the rival you hit.
 - **Lightning:** a fast bolt that leaps between rivals. One on their own gets several small shocks.
 - **Ki-Blast:** hold the button for a beam that shoves rivals away, and you backward.
-- **Mirror Image:** two copies of you walk around for 3 seconds and mimic your spells, harmlessly.
+- **Mirror Image:** two copies of you walk around for 3 seconds and copy your spells, with 10% of the damage and pushback.
+- **Recall:** go back to where you were 3 seconds ago. Nothing shows where that is.
 
 A perfect parry turns most of them against their caster.
 
