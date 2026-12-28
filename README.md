@@ -10,13 +10,24 @@ Windows may say it protected your PC, because the game is not signed with a paid
 
 ## Play online
 
-Modes: 1v1, 1v1v1, 1v1v1v1 and 2v2. Everyone needs the same version.
+Two to four players, everyone for themselves or 2v2. Bots can fill free seats. Everyone needs the same version.
 
 1. One player picks **Host a game** and shares the five-letter room code.
 2. The others pick **Join a game** and type the code.
 3. The host presses **Start match**.
 
-You can also play against bots.
+You can also play alone against bots.
+
+## Game modes
+
+**PURE** is just you, your rivals and the lava. In **HAZARD** every arena fights back:
+
+- **Caldera:** the volcanoes hurl burning rocks.
+- **Hellmouth:** a hydra rises from the pit and burns a slice of the arena.
+- **Stonefall:** when the last pillar has fallen, the roof caves in.
+- **Riftgate:** the portals drag you in and hurl you toward the lava.
+
+Ward (R) protects you from all of them.
 
 ## Controls
 
@@ -31,5 +42,7 @@ You can also play against bots.
 | F11 | Fullscreen |
 
 ![Choosing an upgrade](screenshots/shop.png)
+
+![Results after a match](screenshots/results.png)
 
 ![Main menu](screenshots/menu.png)
