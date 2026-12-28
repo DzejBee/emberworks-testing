@@ -1,5 +1,7 @@
 # Cinderfall
 
+![Cinderfall](screenshots/logo.png)
+
 Knock your rivals into the lava. First to three rounds wins.
 
 ![A fight on the arena](screenshots/fight.png)
@@ -17,6 +19,10 @@ Two to four players, everyone for themselves or 2v2. Bots can fill free seats. E
 3. The host presses **Start match**.
 
 You can also play alone against bots.
+
+## Champions
+
+Warlock, Dreadknight, Oracle and Sylvan, in eight colors. They play the same, so pick the one you like.
 
 ## Game modes
 
@@ -38,7 +44,7 @@ Everyone has Fireball, Blink, Arcane Push and Ward, and picks one more in the me
 - **Swap:** trade places with the rival you hit.
 - **Chain Lightning:** a fast bolt that leaps from rival to rival.
 - **Ki-Blast:** hold the button for a beam that shoves rivals away, and you backward.
-- **Mirror Image:** two copies of you walk around and mimic your spells, harmlessly.
+- **Mirror Image:** two copies of you walk around for 3 seconds and mimic your spells, harmlessly.
 
 A perfect parry turns most of them against their caster.
 
