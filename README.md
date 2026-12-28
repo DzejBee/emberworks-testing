@@ -29,6 +29,19 @@ You can also play alone against bots.
 
 Ward (R) protects you from all of them.
 
+## Extra spells (beta)
+
+Everyone has Fireball, Blink, Arcane Push and Ward, and picks one more in the menu:
+
+- **Boomerang:** a giant shuriken that hits on the way out and on the way back.
+- **Root:** roots break out of the ground and hold whoever stands there.
+- **Swap:** trade places with the rival you hit.
+- **Chain Lightning:** a fast bolt that leaps from rival to rival.
+- **Ki-Blast:** hold the button for a beam that shoves rivals away, and you backward.
+- **Mirror Image:** two copies of you walk around and mimic your spells, harmlessly.
+
+A perfect parry turns most of them against their caster.
+
 ## Controls
 
 | Key | Action |
@@ -38,6 +51,7 @@ Ward (R) protects you from all of them.
 | Q | Blink |
 | E | Arcane Push |
 | R | Ward |
+| Right click or F | Your extra spell |
 | 1-4 | Choose an upgrade between rounds |
 | F11 | Fullscreen |
 
