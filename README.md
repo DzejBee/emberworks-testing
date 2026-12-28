@@ -22,7 +22,7 @@ You can also play alone against bots.
 
 ## Champions
 
-Warlock, Dreadknight, Oracle and Sylvan, in eight colors. They play the same, so pick the one you like.
+Warlock, Dreadknight, Oracle and Mentra, in eight colors. They play the same, so pick the one you like.
 
 ## Game modes
 
