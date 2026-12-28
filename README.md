@@ -18,7 +18,7 @@ Two to four players, everyone for themselves or 2v2. Bots can fill free seats. E
 2. The others pick **Join a game** and type the code.
 3. The host presses **Start match**.
 
-You can also play alone against bots.
+You can also play alone against bots, or try things out in **Practice** against a dummy that stands still.
 
 ## Champions
 
@@ -28,21 +28,21 @@ Warlock, Dreadknight, Oracle and Mentra, in eight colors. They play the same, so
 
 **PURE** is just you, your rivals and the lava. In **HAZARD** every arena fights back:
 
-- **Caldera:** the volcanoes hurl burning rocks.
+- **Caldera:** the volcanoes hurl burning rocks. Parry one and it flies off to land somewhere else.
 - **Hellmouth:** a hydra rises from the pit and burns a slice of the arena.
-- **Stonefall:** when the last pillar has fallen, the roof caves in.
+- **Rockdust:** when the last pillar has fallen, the roof caves in. Parried debris shatters into flying pieces.
 - **Riftgate:** the portals drag you in and hurl you toward the lava.
 
 Ward (R) protects you from all of them.
 
 ## Extra spells (beta)
 
-Everyone has Fireball, Blink, Arcane Push and Ward, and picks one more in the menu:
+Everyone has Fireball, Blink, Arcane Push and Ward, and picks one more before the match:
 
 - **Boomerang:** a giant shuriken that hits on the way out and on the way back.
 - **Root:** roots break out of the ground and hold whoever stands there.
 - **Swap:** trade places with the rival you hit.
-- **Chain Lightning:** a fast bolt that leaps from rival to rival.
+- **Lightning:** a fast bolt that leaps between rivals. One on their own gets several small shocks.
 - **Ki-Blast:** hold the button for a beam that shoves rivals away, and you backward.
 - **Mirror Image:** two copies of you walk around for 3 seconds and mimic your spells, harmlessly.
 
