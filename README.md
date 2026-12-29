@@ -28,7 +28,7 @@ Warlock, Dreadknight, Oracle and Mentra, in eight colors. They play the same, so
 
 **PURE** is just you, your rivals and the lava. In **HAZARD** every arena fights back:
 
-- **Caldera:** the volcanoes hurl burning rocks. Parry one and it flies off to land somewhere else.
+- **Caldera:** the volcanoes hurl burning rocks. Parry one and it flies at a random rival.
 - **Hellmouth:** a hydra rises from the pit and burns a slice of the arena.
 - **Rockdust:** when the last pillar has fallen, the roof caves in. Parried debris shatters into flying pieces.
 - **Riftgate:** the portals drag you in and hurl you toward the lava.
@@ -39,15 +39,31 @@ Ward (R) protects you from all of them.
 
 Everyone has Fireball, Blink, Arcane Push and Ward, and picks one more before the match:
 
-- **Boomerang:** a giant shuriken that hits on the way out and on the way back.
+- **Boomerang:** a giant shuriken that hits on the way out, on the way back, and behind you before it comes home.
 - **Root:** roots break out of the ground and hold whoever stands there.
 - **Swap:** trade places with the rival you hit.
 - **Lightning:** a fast bolt that leaps between rivals. One on their own gets several small shocks.
 - **Ki-Blast:** hold the button for a beam that shoves rivals away, and you backward.
 - **Mirror Image:** two copies of you walk around for 3 seconds and copy your spells, with 10% of the damage and pushback.
 - **Recall:** go back to where you were 3 seconds ago. Nothing shows where that is.
+- **Life Drain:** a green skull that drains 15% of a rival's health to you over 2 seconds.
+- **Stone Barrier:** three stones circle you. Each breaks to stop a projectile or to push a rival away.
+- **Glacier Stalker:** an ice copy of you walks at a rival, pushes them and slows them by 35%. Two hits break it.
+- **Void:** eats a hole into the arena for 3 seconds. It burns you too.
+- **Homing Mimsyle:** a monkey on a firework rocket that chases a rival. Blink shakes it off.
+- **Lash:** a lasso that lifts the rival it hits. Cast it again to throw them.
 
 A perfect parry turns most of them against their caster.
+
+## Passives (beta)
+
+Pick one of these too:
+
+- **Martyr:** defeated, you drop a bomb that knocks everyone away.
+- **Phoenix:** once a round, you rise again with 5 health and full impact.
+- **Vanguard:** a perfect parry makes you 30% faster for 3 seconds.
+- **Blink-er:** your Blink goes up to 30% farther.
+- **Echo:** every Fireball sends a second one with 25% of its strength.
 
 ## Controls
 
