@@ -46,7 +46,7 @@ Everyone has Fireball, Blink, Arcane Push and Ward, and picks one more before th
 - **Ki-Blast:** hold the button for a beam that shoves rivals away, and you backward.
 - **Mirror Image:** two copies of you walk around for 3 seconds and copy your spells, with 10% of the damage and pushback.
 - **Recall:** go back to where you were 3 seconds ago. Nothing shows where that is.
-- **Life Drain:** a green skull that drains 15% of a rival's health to you over 2 seconds.
+- **Transfusion:** a black skull that takes 10 health from a rival for you over 2 seconds, and moves up to 30 of your impact onto them.
 - **Stone Barrier:** three stones circle you. Each breaks to stop a projectile or to push a rival away.
 - **Glacier Stalker:** an ice copy of you walks at a rival, pushes them and slows them by 35%. Two hits break it.
 - **Void:** eats a hole into the arena for 3 seconds. It burns you too.
@@ -59,10 +59,10 @@ A perfect parry turns most of them against their caster.
 
 Pick one of these too:
 
-- **Martyr:** defeated, you drop a bomb that knocks everyone away.
+- **Martyr:** defeated, you drop a bomb that knocks everyone away. From the lava, it is tossed back onto the arena.
 - **Phoenix:** once a round, you rise again with 5 health and full impact.
 - **Vanguard:** a perfect parry makes you 30% faster for 3 seconds.
-- **Blink-er:** your Blink goes up to 30% farther.
+- **Blink-er:** your Blink goes up to 60% farther.
 - **Echo:** every Fireball sends a second one with 25% of its strength.
 
 ## Controls
@@ -83,3 +83,5 @@ Pick one of these too:
 ![Results after a match](screenshots/results.png)
 
 ![Main menu](screenshots/menu.png)
+
+![Choosing a champion, spell, passive and arena](screenshots/setup.png)
