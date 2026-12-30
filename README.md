@@ -35,6 +35,7 @@ Warlock, Dreadknight, Oracle and Mentra, in eight colors. They play the same, so
 - **Rockdust:** when the last pillar has fallen, the roof caves in. Parried debris shatters into flying pieces.
 - **Riftgate:** the portals drag you in and hurl you toward the lava.
 - **Featherstep:** burning rocks smash the blocks they land on. In every mode, blocks crack and fall under whoever stands on them; only the gold ones always hold.
+- **Caldera XL (beta):** Caldera, but twice as wide and with twice as many rocks. Shuffle leaves it out.
 
 Ward (R) protects you from all of them.
 
@@ -53,7 +54,7 @@ Everyone has Fireball, Blink and Ward, and picks two more before the match:
 - **Mirror Image:** two copies of you walk around for 6 seconds and copy your spells, with 10% of the damage and pushback. Two hits break one.
 - **Recall:** go back to where you were 3 seconds ago. Nothing shows where that is.
 - **Transfusion:** a black skull that takes 10 health from a rival for you, and gives them up to 30% of your impact.
-- **Stone Barrier:** a curved piece of stone wall spins around you. It stops one spell that flies into it.
+- **Stone Barrier:** a curve of rough rocks spins around you. It stops one spell that flies into it.
 - **Glacier Stalker:** an ice copy of you walks at a rival, pushes them and slows them by 35%. Two hits break it.
 - **Void:** eats a hole into the arena for 3 seconds. It burns you too.
 - **Homing Mimsyle:** a monkey on a firework rocket that chases a rival. Blink shakes it off.
@@ -72,8 +73,8 @@ Pick one of these too:
 - **Martyr:** defeated, you drop a bomb that knocks everyone away. In the lava, it is tossed onto the platform first.
 - **Phoenix:** once a round, you rise again with 5 health and full impact.
 - **Vanguard:** you are 30% faster while you block, and for 3 seconds after.
-- **Blink-er:** your Blink goes up to 60% farther.
-- **Echo:** every Fireball sends a second one with 25% of its strength.
+- **Blink-er:** you can Blink twice in a row. Each Blink comes back after the usual cooldown.
+- **Echo:** every Fireball sends a second one with 25% of its strength. Blocking or parrying the first stops both.
 - **Berserk:** the less health you have, the harder you hit, up to 60% more.
 - **Heavy:** every hit pushes you 30% less.
 - **Glass Cannon:** you deal 30% more damage and pushback, but take 100% more of both.
@@ -90,7 +91,7 @@ You can change all of these under **Options**.
 | R | Ward |
 | Right click or F | Your first spell |
 | E | Your second spell |
-| 1-4 | Choose an upgrade between rounds |
+| Mouse | Between rounds: click an upgrade, then **Confirm** |
 | Esc | Pause (online: open the menu, the match goes on) |
 | F11 | Fullscreen |
 | Mouse wheel, middle button, C | Zoom, look around, center: with **Free camera (beta)** turned on under Options |
