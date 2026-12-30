@@ -49,7 +49,7 @@ Everyone has Fireball, Blink, Arcane Push and Ward, and picks one more before th
 - **Swap:** trade places with the rival you hit.
 - **Lightning:** a fast bolt that leaps between rivals. One on their own gets several small shocks.
 - **Ki-Blast:** hold the button for a beam that shoves rivals away, and you backward.
-- **Mirror Image:** two copies of you walk around for 3 seconds and copy your spells, with 10% of the damage and pushback.
+- **Mirror Image:** two copies of you walk around for 6 seconds and copy your spells, with 10% of the damage and pushback. Two hits break one.
 - **Recall:** go back to where you were 3 seconds ago. Nothing shows where that is.
 - **Transfusion:** a black skull that takes 10 health from a rival for you, and gives them up to 30% of your impact.
 - **Stone Barrier:** three stones circle you. Each breaks to stop a projectile or to push a rival away.
