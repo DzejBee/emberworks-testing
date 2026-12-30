@@ -32,6 +32,7 @@ Warlock, Dreadknight, Oracle and Mentra, in eight colors. They play the same, so
 - **Hellmouth:** a hydra rises from the pit and burns a slice of the arena.
 - **Rockdust:** when the last pillar has fallen, the roof caves in. Parried debris shatters into flying pieces.
 - **Riftgate:** the portals drag you in and hurl you toward the lava.
+- **Featherstep:** burning rocks smash the blocks they land on. In every mode, blocks crack and fall under whoever stands on them; only the gold ones always hold.
 
 Ward (R) protects you from all of them.
 
@@ -63,9 +64,12 @@ Pick one of these too:
 
 - **Martyr:** defeated, you drop a bomb that knocks everyone away. In the lava, it is tossed onto the platform first.
 - **Phoenix:** once a round, you rise again with 5 health and full impact.
-- **Vanguard:** a perfect parry makes you 30% faster for 3 seconds.
+- **Vanguard:** you are 30% faster while you block, and for 3 seconds after.
 - **Blink-er:** your Blink goes up to 60% farther.
 - **Echo:** every Fireball sends a second one with 25% of its strength.
+- **Berserk:** the less health you have, the harder you hit, up to 60% more.
+- **Heavy:** every hit pushes you 30% less.
+- **Glass Cannon:** you deal 30% more damage and pushback, but take 100% more of both.
 
 ## Controls
 
@@ -82,6 +86,7 @@ You can change all of these under **Options**.
 | 1-4 | Choose an upgrade between rounds |
 | Esc | Pause (online: open the menu, the match goes on) |
 | F11 | Fullscreen |
+| Mouse wheel, middle button, C | Zoom, look around, center: with **Free camera (beta)** turned on under Options |
 
 ![Choosing an upgrade](screenshots/shop.png)
 
