@@ -16,9 +16,9 @@ You only have to do this once: the game looks for a new version when it starts, 
 
 Two to four players, everyone for themselves or 2v2. Bots can fill free seats. Everyone needs the same version; restart the game to update it.
 
-1. One player chooses **Multiplayer**, presses **PLAY**, picks **Host a game** and shares the five-letter room code.
+1. One player chooses **Multiplayer**, then **Host a game**, and shares the five-letter room code.
 2. The others do the same but pick **Join a game**, and type the code.
-3. Everyone chooses a champion, a spell and a passive. The host presses **PLAY** on the last page.
+3. Everyone chooses a champion, two spells and a passive. The host presses **Play** on the last page.
 
 You can also play alone against bots, or try things out in **Practice** against a dummy that stands still, without cooldowns if you like.
 
@@ -38,12 +38,13 @@ Warlock, Dreadknight, Oracle and Mentra, in eight colors. They play the same, so
 
 Ward (R) protects you from all of them.
 
-## Extra spells (beta)
+## Spells (beta)
 
-Everyone has Fireball, Blink, Arcane Push and Ward, and picks one more before the match:
+Everyone has Fireball, Blink and Ward, and picks two more before the match:
 
-![Choosing a spell](screenshots/spells.png)
+![Choosing the spells](screenshots/spells.png)
 
+- **Arcane Push:** a wave around you that throws every rival nearby away.
 - **Boomerang:** a giant shuriken that hits on the way out, on the way back, and behind you before it comes home.
 - **Root:** roots break out of the ground and hold whoever stands there.
 - **Swap:** trade places with the rival you hit.
@@ -52,11 +53,15 @@ Everyone has Fireball, Blink, Arcane Push and Ward, and picks one more before th
 - **Mirror Image:** two copies of you walk around for 6 seconds and copy your spells, with 10% of the damage and pushback. Two hits break one.
 - **Recall:** go back to where you were 3 seconds ago. Nothing shows where that is.
 - **Transfusion:** a black skull that takes 10 health from a rival for you, and gives them up to 30% of your impact.
-- **Stone Barrier:** three stones circle you. Each breaks to stop a projectile or to push a rival away.
+- **Stone Barrier:** a curved piece of stone wall spins around you. It stops one spell that flies into it.
 - **Glacier Stalker:** an ice copy of you walks at a rival, pushes them and slows them by 35%. Two hits break it.
 - **Void:** eats a hole into the arena for 3 seconds. It burns you too.
 - **Homing Mimsyle:** a monkey on a firework rocket that chases a rival. Blink shakes it off.
 - **Lash:** a lasso that lifts the rival it hits. Cast it again to throw them.
+- **Mind Control:** a slow mask that follows your crosshair. Whoever it hits walks where you walk for 1.5 seconds, while you stand still.
+- **Confuse:** a flask that bursts into a cloud. Everyone who touches it walks the other way for 2.5 seconds, you too.
+
+Or pick **Random**, and chance gives you a new one every match. That works for the passive too.
 
 A perfect parry turns most of them against their caster.
 
@@ -82,9 +87,9 @@ You can change all of these under **Options**.
 | WASD | Move |
 | Left click | Fireball |
 | Q | Blink |
-| E | Arcane Push |
 | R | Ward |
-| Right click or F | Your extra spell |
+| Right click or F | Your first spell |
+| E | Your second spell |
 | 1-4 | Choose an upgrade between rounds |
 | Esc | Pause (online: open the menu, the match goes on) |
 | F11 | Fullscreen |
