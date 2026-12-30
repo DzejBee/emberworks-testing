@@ -10,9 +10,11 @@ Knock your rivals into the lava. First to three rounds wins.
 
 Windows may say it protected your PC, because the game is not signed with a paid certificate. Choose **More info**, then **Run anyway**. If the firewall asks, allow access.
 
+You only have to do this once: the game looks for a new version when it starts, and updates itself. Keep the folder somewhere it may write, like Documents or the Desktop.
+
 ## Play online
 
-Two to four players, everyone for themselves or 2v2. Bots can fill free seats. Everyone needs the same version.
+Two to four players, everyone for themselves or 2v2. Bots can fill free seats. Everyone needs the same version; restart the game to update it.
 
 1. One player chooses **Multiplayer**, presses **PLAY**, picks **Host a game** and shares the five-letter room code.
 2. The others do the same but pick **Join a game**, and type the code.
