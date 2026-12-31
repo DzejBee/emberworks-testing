@@ -18,7 +18,7 @@ Two to four players, everyone for themselves or 2v2. Bots can fill free seats. E
 
 1. One player chooses **Multiplayer**, then **Host a game**, and shares the five-letter room code.
 2. The others do the same but pick **Join a game**, and type the code.
-3. Everyone chooses a champion, two spells and a passive. The host presses **Play** on the last page.
+3. Everyone chooses a champion, two spells and a passive, then presses **Ready** on the last page. Once all of you are ready, the match starts by itself after 5 seconds.
 
 You can also play alone against bots, or try things out in **Practice** against a dummy that stands still, without cooldowns if you like.
 
@@ -45,22 +45,23 @@ Everyone has Fireball, Blink and Ward, and picks two more before the match:
 
 ![Choosing the spells](screenshots/spells.png)
 
-- **Arcane Push:** a wave around you that throws every rival nearby away.
-- **Boomerang:** a giant shuriken that hits on the way out, on the way back, and behind you before it comes home.
-- **Root:** roots break out of the ground and hold whoever stands there.
-- **Swap:** trade places with the rival you hit.
-- **Lightning:** a fast bolt that leaps between rivals. One on their own gets several small shocks.
-- **Ki-Blast:** hold the button for a beam that shoves rivals away, and you backward.
-- **Mirror Image:** two copies of you walk around for 6 seconds and copy your spells, with 10% of the damage and pushback. Two hits break one.
-- **Recall:** go back to where you were 3 seconds ago. Nothing shows where that is.
-- **Transfusion:** a black skull that takes 10 health from a rival for you, and gives them up to 30% of your impact.
-- **Stone Barrier:** a curve of rough rocks spins around you. It stops one spell that flies into it.
-- **Glacier Stalker:** an ice copy of you walks at a rival, pushes them and slows them by 35%. Two hits break it.
-- **Void:** eats a hole into the arena for 3 seconds. It burns you too.
-- **Homing Mimsyle:** a monkey on a firework rocket that chases a rival. Blink shakes it off.
-- **Lash:** a lasso that lifts the rival it hits. Cast it again to throw them.
-- **Mind Control:** a slow mask that follows your crosshair. Whoever it hits walks where you walk for 1.5 seconds, while you stand still.
-- **Confuse:** a flask that bursts into a cloud. Everyone who touches it walks the other way for 2.5 seconds, you too.
+- **Boomerang:** Flies out, spins in place, then returns past you and back. Hits rivals all the way.
+- **Root:** After a short delay, roots hold every rival in the area. Blink breaks free.
+- **Swap:** Fires an orb. You trade places with the rival it hits.
+- **Lightning:** A fast bolt that jumps between nearby rivals and pushes them. With no one to jump to, it shocks its target again.
+- **Ki-Blast:** Hold to fire a beam that pushes rivals away. It also pushes you back, much harder if someone blocks it.
+- **Mirror Image:** Creates two copies and shuffles you among them. They copy your base spells and Arcane Push, but weakly. Two hits break one.
+- **Recall:** Return to where you were 3 seconds ago. The spot is not marked.
+- **Transfusion:** Fires a skull that steals health from the rival it hits and gives them some of your impact.
+- **Stone Barrier:** A piece of wall circles you. It blocks one spell, then breaks.
+- **Glacier Stalker:** An ice copy chases the rival nearest your crosshair, then pushes and slows them. Two hits break it.
+- **Void:** Opens a hole in the floor that burns everyone like lava, you included.
+- **Homing Mimsyle:** A monkey on a rocket chases the rival nearest your crosshair. It turns slowly, so Blink can shake it off.
+- **Lash:** Lifts the rival it hits. Cast again to throw them toward your crosshair.
+- **Mind Control:** Steer a slow mask with your crosshair. Your movement keys then move the rival it hits, while you stand still.
+- **Confuse:** Throws a flask that leaves a cloud. Movement is reversed for everyone who touches it, you included.
+- **Arcane Push:** Pushes all nearby rivals away from you. The closer they are, the harder the push.
+- **Solar Blast:** Blinds rivals in a short cone, so they only see what is close. Any Ward reflects it, even without a parry.
 
 Or pick **Random**, and chance gives you a new one every match. That works for the passive too.
 
@@ -70,14 +71,15 @@ A perfect parry turns most of them against their caster.
 
 Pick one of these too:
 
-- **Martyr:** defeated, you drop a bomb that knocks everyone away. In the lava, it is tossed onto the platform first.
-- **Phoenix:** once a round, you rise again with 5 health and full impact.
-- **Vanguard:** you are 30% faster while you block, and for 3 seconds after.
-- **Blink-er:** you can Blink twice in a row. Each Blink comes back after the usual cooldown.
-- **Echo:** every Fireball sends a second one with 25% of its strength. Blocking or parrying the first stops both.
-- **Berserk:** the less health you have, the harder you hit, up to 60% more.
-- **Heavy:** every hit pushes you 30% less.
-- **Glass Cannon:** you deal 30% more damage and pushback, but take 100% more of both.
+- **Martyr:** When defeated, you leave a bomb. If you fall in lava, it lands back on the platform.
+- **Phoenix:** Once per round, you revive after defeat with very little health and full impact.
+- **Vanguard:** Ward doubles your speed while it is up and for 3 seconds after.
+- **Blink-er:** Store two Blinks. They recharge one at a time.
+- **Echo:** A second, weaker Fireball follows each one. Blocking the first stops both.
+- **Berserk:** The lower your health, the more damage and pushback you deal.
+- **Heavy:** You are pushed 30% less.
+- **Glass Cannon:** Deal 30% more damage and pushback, but take twice as much of both.
+- **Ember Spirit:** Take 30% less damage from lava and Fireballs. Fireballs also push you 30% less.
 
 ## Controls
 
@@ -93,8 +95,9 @@ You can change all of these under **Options**.
 | E | Your second spell |
 | Mouse | Between rounds: click an upgrade, then **Confirm** |
 | Esc | Pause (online: open the menu, the match goes on) |
-| F11 | Fullscreen |
-| Mouse wheel, middle button, C | Zoom, look around, center: with **Free camera (beta)** turned on under Options |
+| F11 | Fullscreen on and off. The game starts in fullscreen. |
+| Mouse wheel | Zoom |
+| Middle button, C | Look around, center: with **Free camera (beta)** turned on under Options |
 
 ![Choosing an upgrade](screenshots/shop.png)
 
