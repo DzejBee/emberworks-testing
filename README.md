@@ -49,14 +49,14 @@ Everyone has Fireball, Blink and Ward, and picks two more before the match:
 - **Root:** After a short delay, roots hold every rival in the area. Blink breaks free.
 - **Swap:** Fires an orb. You trade places with the rival it hits.
 - **Lightning:** A fast bolt that jumps between nearby rivals and pushes them. With no one to jump to, it shocks its target again.
-- **Ki-Blast:** Hold to fire a beam that pushes rivals away. It also pushes you back, much harder if someone blocks it.
+- **Ki-Blast:** Hold to fire a beam that pushes rivals away. It turns slowly. It also pushes you back, harder if someone blocks it.
 - **Mirror Image:** Creates two copies and shuffles you among them. They copy your base spells and Arcane Push, but weakly. Two hits break one.
 - **Recall:** Return to where you were 3 seconds ago. The spot is not marked.
 - **Transfusion:** Fires a skull that steals health from the rival it hits and gives them some of your impact.
 - **Stone Barrier:** A piece of wall circles you. It blocks one spell, then breaks.
 - **Glacier Stalker:** An ice copy chases the rival nearest your crosshair, then pushes and slows them. Two hits break it.
 - **Void:** Opens a hole in the floor that burns everyone like lava, you included.
-- **Homing Mimsyle:** A monkey on a rocket chases the rival nearest your crosshair. It turns slowly, so Blink can shake it off.
+- **Homing Mimsyle:** A monkey on a rocket comes around in an arc at the rival nearest your crosshair. It hits anyone in its way.
 - **Lash:** Lifts the rival it hits. Cast again to throw them toward your crosshair.
 - **Mind Control:** Steer a slow mask with your crosshair. Your movement keys then move the rival it hits, while you stand still.
 - **Confuse:** Throws a flask that leaves a cloud. Movement is reversed for everyone who touches it, you included.
@@ -78,8 +78,8 @@ Pick one of these too:
 - **Echo:** A second, weaker Fireball follows each one. Blocking the first stops both.
 - **Berserk:** The lower your health, the more damage and pushback you deal.
 - **Heavy:** You are pushed 30% less.
-- **Glass Cannon:** Deal 30% more damage and pushback, but take twice as much of both.
-- **Ember Spirit:** Take 30% less damage from lava and Fireballs. Fireballs also push you 30% less.
+- **Glass Cannon:** Deal 30% more damage and pushback, but take 40% more of both.
+- **Ember Spirit:** Take 20% less damage from lava and Fireballs. Fireballs also push you 20% less.
 
 ## Controls
 
