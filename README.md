@@ -58,7 +58,7 @@ Everyone has Fireball, Blink and Ward, and picks two more before the match:
 - **Void:** Opens a hole in the floor that burns everyone like lava, you included.
 - **Homing Mimsyle:** A monkey on a rocket comes around in an arc at the rival nearest your crosshair. It hits anyone in its way.
 - **Lash:** Lifts the rival it hits. Cast again to throw them toward your crosshair.
-- **Mind Control:** Steer a slow mask with your crosshair. Your movement keys then move the rival it hits, while you stand still.
+- **Take CONTROL:** Steer a slow crystal head with your crosshair. Your movement keys then move the rival it hits, while you stand still.
 - **Confuse:** Throws a flask that leaves a cloud. Movement is reversed for everyone who touches it, you included.
 - **Arcane Push:** Pushes all nearby rivals away from you. The closer they are, the harder the push.
 - **Solar Blast:** Blinds rivals in a short cone, so they only see what is close. Any Ward reflects it, even without a parry.
@@ -71,7 +71,7 @@ A perfect parry turns most of them against their caster.
 
 Pick one of these too:
 
-- **Martyr:** When defeated, you leave a bomb. If you fall in lava, it lands back on the platform.
+- **Martyr:** When defeated, you throw a bomb at your killer, or at the closest rival if the lava got you. A parry throws it on.
 - **Phoenix:** Once per round, you revive after defeat with very little health and full impact.
 - **Vanguard:** Ward doubles your speed while it is up and for 3 seconds after.
 - **Blink-er:** Store two Blinks. They recharge one at a time.
@@ -97,6 +97,8 @@ You can change all of these under **Options**.
 | Esc | Pause (online: open the menu, the match goes on) |
 | F11 | Fullscreen on and off. The game starts in fullscreen. |
 | Mouse wheel | Zoom |
+| Enter | Chat, in the lobby and in a match online |
+| Your spell keys | Emotes (beta), if you won the round, until the upgrades open |
 | Middle button, C | Look around, center: with **Free camera (beta)** turned on under Options |
 
 ![Choosing an upgrade](screenshots/shop.png)
