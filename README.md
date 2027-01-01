@@ -36,8 +36,13 @@ Warlock, Dreadknight, Oracle and Mentra, in eight colors. They play the same, so
 - **Riftgate:** the portals drag you in and hurl you toward the lava.
 - **Featherstep:** burning rocks smash the blocks they land on. In every mode, blocks crack and fall under whoever stands on them; only the gold ones always hold.
 - **Caldera XL (beta):** Caldera, but twice as wide and with twice as many rocks. Shuffle leaves it out.
+- **Aestus (trial):** two gods share the arena. If you face the one in whose half you stand, they charm you toward the lava. Type the keys on the screen to break free. Shuffle leaves it out.
 
 Ward (R) protects you from all of them.
+
+**Ember Eggs (beta)** land in every arena. Hit one three times, and it drops a buff for whoever walks over it: a stronger Fireball, speed, a steady stand, fresh cooldowns or health.
+
+Eliminating a rival gives you health back and takes some of your impact. And if you fall into the lava, a perfect parry there carries you back onto land.
 
 ## Spells (beta)
 
@@ -62,6 +67,7 @@ Everyone has Fireball, Blink and Ward, and picks two more before the match:
 - **Confuse:** Throws a flask that leaves a cloud. Movement is reversed for everyone who touches it, you included.
 - **Arcane Push:** Pushes all nearby rivals away from you. The closer they are, the harder the push.
 - **Solar Blast:** Blinds rivals in a short cone, so they only see what is close. Any Ward reflects it, even without a parry.
+- **Ab Astris:** A hand of stars appears near your crosshair and flicks the rival before it toward you. Parried, a beam from the stars falls on you.
 
 Or pick **Random**, and chance gives you a new one every match. That works for the passive too.
 
